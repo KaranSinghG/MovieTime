@@ -1,0 +1,1 @@
+ALTER TABLE movie ALTER COLUMN release_year set not null;

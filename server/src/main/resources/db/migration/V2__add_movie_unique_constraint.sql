@@ -1,0 +1,1 @@
+ALTER TABLE movie ADD CONSTRAINT unique_title_release_year_constraint UNIQUE (title,release_year);
